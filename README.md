@@ -12,8 +12,9 @@ Get the latest version from **Releases** (on the right of this page):
 
 | Your computer | Download |
 |---|---|
-| Windows 10 or 11 | `IdeaForgeX-1.0.5-windows.zip` |
-| Mac with Apple silicon (M1 or newer), macOS 13+ | `IdeaForgeX-1.0.5-mac.zip` |
+| Windows 10 or 11 | `IdeaForgeX-1.0.6-windows.zip` |
+
+A Mac version isn't on sale yet. Email **scott@torvuslabs.com** if you want to try it early.
 
 Then follow **QUICKSTART.pdf** (inside the download): install, turn on Claude, and save your first idea.
 
@@ -30,7 +31,8 @@ Then follow **QUICKSTART.pdf** (inside the download): install, turn on Claude, a
 
 ## License
 
-Idea ForgeX is commercial software. Use requires a paid license, issued in your name. To buy one, email
-**scott@torvuslabs.com**. See LICENSE.txt in the download for the terms.
+Idea ForgeX is commercial software: free to try for 14 days, then a one-time license from
+**[torvuslabs.com/idea-forgex](https://torvuslabs.com/idea-forgex)**. See LICENSE.txt in the download for the terms.
+Questions: **scott@torvuslabs.com**.
 
 © 2026 Torvus. Idea ForgeX™ and Torvus™ are trademarks of Torvus.
